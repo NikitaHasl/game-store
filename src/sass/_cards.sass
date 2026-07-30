@@ -3,3 +3,42 @@
 .cards
   background-color: base.$color-gray-light
   grid-column: center-start / center-end
+  display: grid
+  grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr))
+  gap: 4rem 6rem
+  padding: 15rem 0
+.card
+  background-color: base.$color-blue-dark
+  display: grid
+  grid-template-columns: repeat(2, 1fr)
+  row-gap: 4.5rem
+  &__img
+    width: 100%
+    grid-column: 1 / -1
+    grid-row: 1 / 2
+  &__svg
+    width: 2rem
+    height: 2rem
+    margin-right: 1rem
+  &__title
+    grid-column: 1 / -1
+    grid-row: 1 / 2
+    padding: 1.5rem 11rem
+    background-color: base.$color-green-dark
+    font-size: 1.4rem
+    font-weight: 700
+    text-align: center
+    color: base.$color-gray-light
+    width: 90%
+    justify-self: center
+    align-self: end
+    transform: translateY(50%)
+  &__btn
+    grid-column: 1 / -1
+  &__info
+    margin-left: 2.5rem
+    display: flex
+    & p
+      font-size: 1.6rem
+      color: base.$color-gray-light
+      font-weight: 300
