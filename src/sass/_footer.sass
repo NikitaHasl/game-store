@@ -3,3 +3,29 @@
 .footer
   background-color: base.$color-blue-dark
   grid-column: full-start / full-end
+  padding: 8rem 3rem
+  border-top: .3rem solid base.$color-gray-light
+  display: grid
+  gap: 8rem
+  &__logo
+    text-align: center
+  .navigation
+    &__list
+      list-style: none
+      display: grid
+      grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr))
+      justify-items: center
+      gap: 3rem
+    &__link
+      display: inline-block
+      transition: all .3s
+      &:link, &:visited
+        text-decoration: none
+        text-transform: uppercase
+        text-align: center
+        color: base.$color-gray-light
+        font-size: 1.6rem
+        font-weight: 400
+      &:hover
+        transform: scale(1.1)
+        color: base.$color-gray-dark

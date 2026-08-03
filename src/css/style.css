@@ -158,6 +158,7 @@ body {
   grid-template-columns: repeat(8, 1fr);
   grid-template-rows: repeat(7, 5vw);
   gap: 1.5rem;
+  padding: 1.5rem;
 }
 .gallery__img {
   -o-object-fit: cover;
@@ -223,6 +224,36 @@ body {
 .footer {
   background-color: #101d2c;
   grid-column: full-start/full-end;
+  padding: 8rem 3rem;
+  border-top: 0.3rem solid #f5f5f5;
+  display: grid;
+  gap: 8rem;
+}
+.footer__logo {
+  text-align: center;
+}
+.footer .navigation__list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  justify-items: center;
+  gap: 3rem;
+}
+.footer .navigation__link {
+  display: inline-block;
+  transition: all 0.3s;
+}
+.footer .navigation__link:link, .footer .navigation__link:visited {
+  text-decoration: none;
+  text-transform: uppercase;
+  text-align: center;
+  color: #f5f5f5;
+  font-size: 1.6rem;
+  font-weight: 400;
+}
+.footer .navigation__link:hover {
+  transform: scale(1.1);
+  color: #aaaaaa;
 }
 
 .title-1 {
