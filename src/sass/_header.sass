@@ -3,3 +3,33 @@
 .header
   background-color: base.$color-blue-dark
   grid-column: full-start / col-end 6
+  padding: 5rem
+  display: grid
+  grid-template-rows: 1fr min-content minmax(10rem, min-content) 1fr
+  background: url("../img/header-bg.png") center / cover no-repeat
+  &__logo
+    text-align: center
+  &__text
+    font-style: 1.6rem
+    font-weight: 700
+    color: base.$color-gray-dark
+    display: grid
+    grid-template-columns: 1fr max-content 1fr
+    gap: 2rem
+    align-items: center
+    &::before, &::after
+      content: ""
+      height: .1rem
+      display: block
+      background-color: base.$color-gray-dark
+  &__img
+    display: grid
+    grid-template-columns: repeat(4, 1fr)
+    gap: 1rem
+    justify-items: center
+  &__img img
+    height: 2.5rem
+    filter: brightness(70%)
+  &__btn
+    align-self: start
+    justify-self: start
