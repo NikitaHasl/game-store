@@ -95,6 +95,30 @@ body {
 .gamers {
   background-color: #101d2c;
   grid-column: col-start 7/full-end;
+  display: grid;
+  align-content: center;
+  justify-content: center;
+  gap: 5rem;
+}
+.gamers__item {
+  display: grid;
+  grid-template-columns: min-content max-content;
+  align-items: center;
+  gap: 2rem;
+}
+.gamers__img {
+  width: 7rem;
+}
+.gamers__title {
+  text-align: center;
+}
+.gamers__score {
+  font-size: 1.6rem;
+  color: #aaaaaa;
+  font-weight: 300;
+}
+.gamers__item:not(:last-child) {
+  margin-bottom: 2.5rem;
 }
 
 .features {

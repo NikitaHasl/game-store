@@ -3,3 +3,22 @@
 .gamers
   background-color: base.$color-blue-dark
   grid-column: col-start 7 / full-end
+  display: grid
+  align-content: center
+  justify-content: center
+  gap: 5rem
+  &__item
+    display: grid
+    grid-template-columns: min-content max-content
+    align-items: center
+    gap: 2rem
+  &__img
+    width: 7rem
+  &__title
+    text-align: center
+  &__score
+    font-size: 1.6rem
+    color: base.$color-gray-dark
+    font-weight: 300
+  &__item:not(:last-child)
+    margin-bottom: 2.5rem
