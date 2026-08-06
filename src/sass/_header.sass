@@ -2,11 +2,14 @@
 
 .header
   background-color: base.$color-blue-dark
-  grid-column: full-start / col-end 6
+  grid-column: full-start / col-end 5
   padding: 5rem
   display: grid
   grid-template-rows: 1fr min-content minmax(10rem, min-content) 1fr
   background: url("../img/header-bg.png") center / cover no-repeat
+  @include base.respond(tab-port)
+    grid-column: full-start / full-end
+
   &__logo
     text-align: center
   &__text

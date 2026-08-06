@@ -2,14 +2,29 @@
 
 .gamers
   background-color: base.$color-blue-dark
-  grid-column: col-start 7 / full-end
+  grid-column: col-start 6 / full-end
   display: grid
   align-content: center
-  justify-content: center
+  justify-items: center
   gap: 5rem
+  padding: 0 3rem
+  @include base.respond(tab-port)
+    padding: 5rem
+    grid-column: full-start / full-end
+    justify-items: stretch
+  @include base.respond(phone)
+    justify-items: center
+  &__top
+    display: grid
+    gap: 2.5rem
+    @include base.respond(tab-port)
+      gap: 3rem
+      grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr))
+    @include base.respond(phone)
+      grid-template-columns: min-content
   &__item
     display: grid
-    grid-template-columns: min-content max-content
+    grid-template-columns: max-content max-content
     align-items: center
     gap: 2rem
   &__img
@@ -20,5 +35,3 @@
     font-size: 1.6rem
     color: base.$color-gray-dark
     font-weight: 300
-  &__item:not(:last-child)
-    margin-bottom: 2.5rem
